@@ -100,5 +100,22 @@ You can install Jenkins on macOS
     - For the latest release version `brew install jenkins`
     - For the LTS version `brew install jenkins-lts`
 
+## Windows
 
+1. Download the latest package from [http://mirrors.jenkins.io/windows/latest](http://mirrors.jenkins.io/windows/latest).
+2. Open the package and follow the instructions.
 
+## Docker
+
+1. Pull the official [Jenkins image from the Docker repository](https://hub.docker.com/r/jenkins/jenkins) with the following command:
+    - `docker pull jenkins/jenkins`
+2. Run a container using this image to map the data directory from the container to the host with the following command:
+    - `docker run -d -p [ContainerPort]:[JenkindsPort] -v $PWD/jenkins:[ContainerDirectory] -t [HostJenkindDirectroy]`
+
+For example, if you want the instance configured as follows:
+||Docker|Jenkins|
+|---|---|---|
+|Path|/var/jenkins_home|jenkins/|
+|Port|49001|8080|
+Enter the following command:
+`docker run -d -p 49001:8080 -v $PWD/jenkins:/var/jenkins_home -t jenkins/jenkins`
