@@ -91,7 +91,7 @@ You can install Jenkins on macOS
 
 ### Using a package
 
-1. Download the latest package from [http://mirrors.jenkins.io/osx/latest].
+1. Download the latest package from [http://mirrors.jenkins.io/osx/latest](http://mirrors.jenkins.io/osx/latest).
 2. Open the package and follow the instructions.
 
 ### With brew
