@@ -49,6 +49,18 @@ This package installation will:
 - Direct console log output to the file `/var/log/jenkins/jenkins.log`. Check this file if you are troubleshooting Jenkins.
 - Populate `/etc/default/jenkins` with configuration parameters for the launch, such as `JENKINS_HOME`.
 - Set Jenkins to listen on port 8080. Access this port with your browser to start configuration.
-  - If your `/etc/init.d/jenkins` file fails to start Jenkins, edit `/etc/default/jenkins` and replace the port value in the line `----HTTP_PORT=8080----` with any available port value.
+  - If your `/etc/init.d/jenkins` file fails to start Jenkins, edit `/etc/default/jenkins` and replace `8080` in the line `----HTTP_PORT=8080----` with any available port value.
+
+### OpenIndiana Hipster
+
+Jenkins can be installed in either the local or global zone using the [Image Packaging System](https://en.wikipedia.org/wiki/Image_Packaging_System) (IPS).
+
+==**Disclaimer:** This platform is NOT officially supported by the Jenkins team. Use it at your own risk. Packaging and integration described in this section is maintained by the OpenIndiana Hipster team, which bundles the generic jenkins.war to work in that operating environment.==
+
+1. Enter the following commands:
+```
+pkg install jenkins
+svcadm enable jenkins
+```
 
 
