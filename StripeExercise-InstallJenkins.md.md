@@ -76,7 +76,7 @@ This package installation will:
 
 1. Install Java 8 (or the latest version).
 2. Download jenkins.war from [https://jenkins.io/download/](https://jenkins.io/download/).
-3. Run it as a standalone process or under an application server such as Apache Tomcat](http://tomcat.apache.org/).
+3. Run it as a standalone process or under an application server such as [Apache Tomcat](http://tomcat.apache.org/).
 
 Notes:
 - Headless JVM and fonts: For OpenJDK builds on minimalized-footprint systems, there may be [issues running the headless JVM](https://wiki.jenkins.io/display/JENKINS/Jenkins+got+java.awt.headless+problem) because Jenkins needs specific fonts to render certain pages.
