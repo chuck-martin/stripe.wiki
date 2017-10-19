@@ -75,7 +75,7 @@ This package installation will:
 ### Solaris/OmniOS/SmartOS/similar
 
 1. Install Java 8 (or the latest version).
-2. Download jenkins.war from [https://jenkins.io/download/](https://jenkins.io/download/).
+2. Download `jenkins.war` from [https://jenkins.io/download/](https://jenkins.io/download/).
 3. Run it as a standalone process or under an application server such as [Apache Tomcat](http://tomcat.apache.org/).
 
 Notes:
