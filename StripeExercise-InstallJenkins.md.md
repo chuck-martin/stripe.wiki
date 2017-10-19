@@ -32,8 +32,8 @@ The procedure for installing Jenkins on a UNIX/Linux server depend on the flavor
 ### Debian/Ubuntu
 Use `apt` to install Jenkins on Debian-based Linux distributions, such as Ubuntu.
 1. Get a Jenkins package from an apt repository.
- -- [Recent version](https://pkg.jenkins.io/debian/)
- -- [Older, stable LTS versions](https://pkg.jenkins.io/debian-stable/)
+  - [Recent version](https://pkg.jenkins.io/debian/)
+  - [Older, stable LTS versions](https://pkg.jenkins.io/debian-stable/)
 2. Enter the following commands:
 ```
 wget -q -O - https://pkg.jenkins.io/debian/jenkins.io.key | sudo apt-key add -
