@@ -38,7 +38,7 @@ Use `apt` to install Jenkins on Debian-based Linux distributions, such as Ubuntu
     - [Recent version](https://pkg.jenkins.io/debian/)
     - [Older, stable LTS versions](https://pkg.jenkins.io/debian-stable/)
 2. Enter the following commands:
-    ```
+```
 wget -q -O - https://pkg.jenkins.io/debian/jenkins.io.key | sudo apt-key add -
 sudo sh -c 'echo deb http://pkg.jenkins.io/debian-stable binary/ > /etc/apt/sources.list.d/jenkins.list'
 sudo apt-get update
@@ -61,7 +61,7 @@ Jenkins can be installed in either the local or global zone using the [Image Pac
 >**Disclaimer:** This platform is NOT officially supported by the Jenkins team. Use it at your own risk. Packaging and integration described in this section is maintained by the OpenIndiana Hipster team, which bundles the generic `jenkins.war` to work in that operating environment.
 
 1. Enter the following commands:
-    ```
+```
 pkg install jenkins
 svcadm enable jenkins
 ```
