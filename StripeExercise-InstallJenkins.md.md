@@ -55,12 +55,21 @@ This package installation will:
 
 Jenkins can be installed in either the local or global zone using the [Image Packaging System](https://en.wikipedia.org/wiki/Image_Packaging_System) (IPS).
 
->**Disclaimer:** This platform is NOT officially supported by the Jenkins team. Use it at your own risk. Packaging and integration described in this section is maintained by the OpenIndiana Hipster team, which bundles the generic jenkins.war to work in that operating environment.
+>**Disclaimer:** This platform is NOT officially supported by the Jenkins team. Use it at your own risk. Packaging and integration described in this section is maintained by the OpenIndiana Hipster team, which bundles the generic `jenkins.war` to work in that operating environment.
 
 1. Enter the following commands:
 ```
 pkg install jenkins
 svcadm enable jenkins
 ```
+
+This package installation will:
+
+- Create a `jenkins` user to run the service and to own the directory structures under `/var/lib/jenkins`.
+- Pull the OpenJDK8 and other packages required to execute Jenkins, including the `jenkins-core-weekly` package with the latest `jenkins.war`.
+    - Long-Term Support (LTS) Jenkins releases currently do not support OpenZFS-based systems, so no packaging is provided at this time.
+- Set up Jenkins as an SMF service instance (`svc:/network/http:jenkins`) which  can then be enabled with the `svcadm` command as used above.
+- Set up Jenkins to listen on port 8080.
+- Configure the log output to be managed by SMF at `/var/svc/log/network-http:jenkins.log`.
 
 
