@@ -113,9 +113,12 @@ You can install Jenkins on macOS
     - `docker run -d -p [ContainerPort]:[JenkindsPort] -v $PWD/jenkins:[ContainerDirectory] -t [HostJenkindDirectroy]`
 
 For example, if you want the instance configured as follows:
+
 ||Docker|Jenkins|
 |---|---|---|
 |Path|/var/jenkins_home|jenkins/|
 |Port|49001|8080|
+
 Enter the following command:
+
 `docker run -d -p 49001:8080 -v $PWD/jenkins:/var/jenkins_home -t jenkins/jenkins`
