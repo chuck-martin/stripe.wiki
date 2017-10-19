@@ -115,7 +115,7 @@ docker pull jenkins/jenkins
 ```
 2. Enter the following command to run a container using this image to map the data directory from the container to the host:
 ```
-docker run -d -p [ContainerPort]:[JenkinsPort] -v $PWD/jenkins:[ContainerDirectory] -t [JenkinsDirectroy]
+docker run -d -p [ContainerPort]:[JenkinsPort] -v $PWD/jenkins:[ContainerDirectory] -t [JenkinsDirectory]
 ```
 
 For example, if you want the instance configured as follows:
