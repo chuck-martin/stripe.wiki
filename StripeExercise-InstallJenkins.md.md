@@ -116,8 +116,8 @@ For example, if you want the instance configured as follows:
 
 ||Docker|Jenkins|
 |---|---|---|
-|Path|/var/jenkins_home|jenkins/|
 |Port|49001|8080|
+|Path|/var/jenkins_home|jenkins/|
 
 Enter the following command:
 
