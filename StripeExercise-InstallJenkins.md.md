@@ -81,5 +81,24 @@ This package installation will:
 Notes:
 - Headless JVM and fonts: For OpenJDK builds on minimalized-footprint systems, there may be [issues running the headless JVM](https://wiki.jenkins.io/display/JENKINS/Jenkins+got+java.awt.headless+problem) because Jenkins needs specific fonts to render certain pages.
 - ZFS-related JVM crashes: When Jenkins runs on a system detected as a `SunOS` system, it tries to load integration for advanced ZFS features using the bundled `libzfs.jar`, which maps calls from Java to native `libzfs.so` routines provided by the host OS. However, that library was made for binary utilities built for and bundled with the OS and was never intended as a stable interface exposed to consumers. As the forks of Solaris legacy, including ZFS and later the OpenZFS initiative evolved, many different binary function signatures were provided by different host operating systems, and if Jenkins `libzfs.jar` invokes the wrong signature, the whole JVM process crashes. A solution was integrated into `jenkins.war` since weekly release 2.55 (but not in any LTS to date) that enables the administrator to configure which function signatures should be used for each function known to have different variants, apply it to their application server initialization options, and then run and update the generic `jenkins.war` without further workarounds. See the [libzfs4j Git repository](https://github.com/kohsuke/libzfs4j) for more details, including a script to try and "lock-pick" the configuration needed for your particular distribution (in particular if your kernel updates bring a new incompatible `libzfs.so`).
+- Forks of the OpenZFS initiative may provide ZFS on various BSD, Linux, and macOS distributions. Once Jenkins supports detecting ZFS capabilities, rather than relying on the `SunOS` check, the above caveats for ZFS integration with Jenkins should be considered.
+
+## macOS
+
+You can install Jenkins on macOS
+- Using a package
+- With `brew`
+
+### Using a package
+
+1. Download the latest package from [http://mirrors.jenkins.io/osx/latest].
+2. Open the package and follow the instructions.
+
+### With brew
+
+1. Enter the following command:
+    - For the latest release version `brew install jenkins`
+    - For the LTS version `brew install jenkins-lts`
+
 
 
