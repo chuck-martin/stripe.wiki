@@ -1,8 +1,9 @@
 # Install Jenkins (Basic, Non-Production)
 
-This topic describes how to install a non-production, stand-alone instance of Jenkins.
+This topic describes how to install a clean, non-production, stand-alone instance of Jenkins.
 
 - Staging or production instances require additional installation and configuration steps, which are described in [Advanced Jenkins Installation](https://jenkins.io/doc/book/appendix/advanced-installation/).
+- To upgrade a non-production instance, see [Upgrading Jenkins](https://jenkins.io/doc/book/getting-started/upgrading/).
 - A stand-alone instance uses the built-in web server (Jetty). Jenkins can also run as one server in an existing framework, such as Tomcat or Glassfish. See [Advanced Jenkins Installation](https://jenkins.io/doc/book/appendix/advanced-installation/) for details.
 
 Jenkins can be installed on the following systems:
