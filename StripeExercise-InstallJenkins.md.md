@@ -109,10 +109,10 @@ You can install Jenkins on macOS
 
 ## Docker<a id="docker"></a>
 
-1. Pull the official [Jenkins image from the Docker repository](https://hub.docker.com/r/jenkins/jenkins) with the following command:
-    - `docker pull jenkins/jenkins`
-2. Run a container using this image to map the data directory from the container to the host with the following command:
-    - `docker run -d -p [ContainerPort]:[JenkinsPort] -v $PWD/jenkins:[ContainerDirectory] -t [JenkinsDirectroy]`
+1. Enter the following command to pull the official [Jenkins image from the Docker repository](https://hub.docker.com/r/jenkins/jenkins):
+    `docker pull jenkins/jenkins`
+2. Enter the following command to run a container using this image to map the data directory from the container to the host:
+    `docker run -d -p [ContainerPort]:[JenkinsPort] -v $PWD/jenkins:[ContainerDirectory] -t [JenkinsDirectroy]`
 
 For example, if you want the instance configured as follows:
 
