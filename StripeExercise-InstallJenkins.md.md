@@ -55,7 +55,7 @@ This package installation will:
 
 Jenkins can be installed in either the local or global zone using the [Image Packaging System](https://en.wikipedia.org/wiki/Image_Packaging_System) (IPS).
 
-==**Disclaimer:** This platform is NOT officially supported by the Jenkins team. Use it at your own risk. Packaging and integration described in this section is maintained by the OpenIndiana Hipster team, which bundles the generic jenkins.war to work in that operating environment.==
+ == **Disclaimer:** This platform is NOT officially supported by the Jenkins team. Use it at your own risk. Packaging and integration described in this section is maintained by the OpenIndiana Hipster team, which bundles the generic jenkins.war to work in that operating environment.==
 
 1. Enter the following commands:
 ```
