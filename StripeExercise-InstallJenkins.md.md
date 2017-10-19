@@ -23,4 +23,10 @@ For additional details, see [Discussion of hardware recommendations](https://jen
 
 ## UNIX/Linux
 
-The procedure for installing Jenkins on a UNIX/Linux server depend on the flavor of UNIX/Linux. 
+The procedure for installing Jenkins on a UNIX/Linux server depend on the flavor of UNIX/Linux:
+- Debian/Ubuntu
+- OpenIndiana Hipster
+- Solaris/OmniOS/SmartOS/similar
+
+### Debian/Ubuntu
+
