@@ -72,4 +72,12 @@ This package installation will:
 - Set up Jenkins to listen on port 8080.
 - Configure the log output to be managed by SMF at `/var/svc/log/network-http:jenkins.log`.
 
+### Solaris/OmniOS/SmartOS/similar
 
+1. Install Java 8 (or the latest version).
+2. Download jenkins.war from [https://jenkins.io/download/](https://jenkins.io/download/).
+3. Run it as a standalone process or under an application server such as Apache Tomcat](http://tomcat.apache.org/).
+
+Notes:
+- Headless JVM and fonts: For OpenJDK builds on minimalized-footprint systems, there may be [issues running the headless JVM](https://wiki.jenkins.io/display/JENKINS/Jenkins+got+java.awt.headless+problem) because Jenkins needs specific fonts to render certain pages.
+- ZFS-related JVM crashes: When Jenkins runs on a system detected as a `SunOS` system, it tries to load integration for advanced ZFS features using the bundled `libzfs.jar`, which maps calls from Java to native `libzfs.so` routines provided by the host OS. Unfortunately, that library was made for binary utilities built and bundled by the OS along with it at the same time, and was never intended as a stable interface exposed to consumers. As the forks of Solaris legacy, including ZFS and later the OpenZFS initiative evolved, many different binary function signatures were provided by different host operating systems - and when Jenkins libzfs.jar invoked the wrong signature, the whole JVM process crashed. A solution was proposed and integrated in jenkins.war since weekly release 2.55 (and not yet in any LTS to date) which enables the administrator to configure which function signatures should be used for each function known to have different variants, apply it to their application server initialization options and then run and update the generic jenkins.war without further workarounds. See the libzfs4j Git repository for more details, including a script to try and "lock-pick" the configuration needed for your particular distribution (in particular if your kernel updates bring a new incompatible libzfs.so).
