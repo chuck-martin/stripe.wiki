@@ -13,6 +13,9 @@ Jenkins can be installed on the following systems:
  - Docker
 
 For installation on other systems, see [Advanced Jenkins Installation](https://jenkins.io/doc/book/appendix/advanced-installation/).
+
+Once you complete the basic installation of Jenkins, you will need to [create an admin user and password](). You may also want to [install additional plugins]().
+
 ## System Requirements
 ||Minimum|Recommended for Small Teams|
 |---|---|---|
