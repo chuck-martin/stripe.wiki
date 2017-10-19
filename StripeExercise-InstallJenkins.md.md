@@ -7,7 +7,7 @@ This topic describes how to install a clean, non-production, stand-alone instanc
 - A stand-alone instance uses the built-in web server (Jetty). Jenkins can also run as one server in an existing framework, such as Tomcat or Glassfish. See [Advanced Jenkins Installation](https://jenkins.io/doc/book/appendix/advanced-installation/) for details.
 
 Jenkins can be installed on the following systems:
- - UNIX/Linux (Debian/Ubuntu, OpenIndiana Hipster, and Solaris/OmniOS/SmartOS/similar)
+ - [UNIX/Linux]{#unixlinux) ([Debian/Ubuntu](#debianubuntu), OpenIndiana Hipster, and Solaris/OmniOS/SmartOS/similar)
  - macOS
  - Windows
  - Docker
@@ -22,14 +22,14 @@ For installation on other systems, see [Advanced Jenkins Installation](https://j
 
 For additional details, see [Discussion of hardware recommendations](https://jenkins.io/doc/book/hardware-recommendations/).
 
-## UNIX/Linux
+## UNIX/Linux<a id="unixlinux"></a>
 
 The procedure for installing Jenkins on a UNIX/Linux server depend on the flavor of UNIX/Linux:
 - Debian/Ubuntu
 - OpenIndiana Hipster
 - Solaris/OmniOS/SmartOS/similar
 
-### Debian/Ubuntu
+### Debian/Ubuntu<a id="debianubuntu"></a>
 Use `apt` to install Jenkins on Debian-based Linux distributions, such as Ubuntu.
 1. Get a Jenkins package from an apt repository.
     - [Recent version](https://pkg.jenkins.io/debian/)
