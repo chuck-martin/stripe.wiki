@@ -7,7 +7,7 @@ This topic describes how to install a clean, non-production, stand-alone instanc
 - A stand-alone instance uses the built-in web server (Jetty). Jenkins can also run as one server in an existing framework, such as Tomcat or Glassfish. See [Advanced Jenkins Installation](https://jenkins.io/doc/book/appendix/advanced-installation/) for details.
 
 Jenkins can be installed on the following systems:
- - [UNIX/Linux]{#unixlinux) ([Debian/Ubuntu](#debianubuntu), OpenIndiana Hipster, and Solaris/OmniOS/SmartOS/similar)
+ - [UNIX/Linux](#unixlinux) ([Debian/Ubuntu](#debianubuntu), OpenIndiana Hipster, and Solaris/OmniOS/SmartOS/similar)
  - macOS
  - Windows
  - Docker
