@@ -21,3 +21,6 @@ For installation on other systems, see [Advanced Jenkins Installation](https://j
 
 For additional details, see [Discussion of hardware recommendations](https://jenkins.io/doc/book/hardware-recommendations/).
 
+## UNIX/Linux
+
+The procedure for installing Jenkins on a UNIX/Linux server depend on the flavor of UNIX/Linux. 
