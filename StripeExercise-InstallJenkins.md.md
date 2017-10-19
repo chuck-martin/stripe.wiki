@@ -49,5 +49,6 @@ This package installation will:
 - Direct console log output to the file `/var/log/jenkins/jenkins.log`. Check this file if you are troubleshooting Jenkins.
 - Populate `/etc/default/jenkins` with configuration parameters for the launch, such as `JENKINS_HOME`.
 - Set Jenkins to listen on port 8080. Access this port with your browser to start configuration.
+  - If your `/etc/init.d/jenkins` file fails to start Jenkins, edit `/etc/default/jenkins` and replace the port value in the line `----HTTP_PORT=8080----` with any available port value.
 
 
