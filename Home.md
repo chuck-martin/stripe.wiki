@@ -14,4 +14,4 @@ Using the [Jenkins User Handbook](https://jenkins.io/doc/book/getting-started/),
      1. It should be a couple paragraphs at most.
      1. It should not be in Markdown.
 
-The markdwon file in this wiki is what I developed for step 2 for the [Installing Jenkins](https://jenkins.io/doc/book/installing/) page as it existed then. (It may have changed since then.)
+The markdown file in this wiki is what I developed for step 2 for the [Installing Jenkins](https://jenkins.io/doc/book/installing/) page as it existed then. (It may have changed since then.)
