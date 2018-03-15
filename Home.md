@@ -1,4 +1,4 @@
-This is a take-home exercise that I did when I applied for a technical writer position at Stripe in the fall of 2017. This is the entire exercise as it was explained to me:
+This is a take-home exercise that I did when I applied for a technical writer position at a San Francisco company in the fall of 2017. This is the entire exercise as it was explained to me:
 
 Using the [Jenkins User Handbook](https://jenkins.io/doc/book/getting-started/), complete the following:
 
